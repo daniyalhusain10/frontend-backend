@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "LK_Ternima";
+  src: url("/fonts/LK_Ternima-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "inter-font";
+  src: url("/inter/inter-font.ttf") format("woff");
+  font-style: normal;
+}
+@font-face {
+  font-family: "Rollgates-Luxury";
+  src: url("/rollgates/Rollgates-Luxury.otf") format("woff");
+  font-style: normal;
+}
+
+body,html{
+  font-family: "inter-font";
+}
+
+.inter{
+  font-family: "inter-font";
+}
+
+.special{
+  font-family: "Rollgates-Luxury", sans-serif;
+  font-weight: 500;
+}
+
+.bold{
+  font-family: "LK_Ternima";
+}
+
+  @keyframes loading-bar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Agar koi smooth scroll library use kar rahe hain toh use disable karke check karein */
+/* Loader Bar Animation */
+@keyframes loading-bar {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.animate-loading-bar {
+  animation: loading-bar 1.5s infinite ease-in-out;
+}
+
+/* Optional: Hide content until JS loads (Flash prevention) */
+.js-loading body {
+  visibility: hidden;
+}
+
+/* Is class ko use karke scrollbar hide ho jayega lekin scrolling chalti rahegi */
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+
+
